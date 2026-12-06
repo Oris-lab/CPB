@@ -18,3 +18,4 @@ Joc matematic este o aplicație desktop educațională creată pentru exersarea 
 - Calcularea și afișarea automată a scorului
 - Selectarea nivelului de dificultate
 - Salvarea progresului și a scorului maxim
+# 123
